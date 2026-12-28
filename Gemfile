@@ -7,4 +7,4 @@ gemspec
 
 gem 'rake'
 
-gem 'rubocop-config', github: 'jgraichen/rubocop-config', ref: '5577334dbc0290a05f0280e21119c695c12349b4'
+gem 'rubocop-config', github: 'jgraichen/rubocop-config', ref: '3d7e1c68fdac98462548355afd8ce3550e7be7f9'
